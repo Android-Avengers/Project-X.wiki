@@ -5,13 +5,19 @@
 ## Videos
 * [Clean Architecture w/Compose](https://www.youtube.com/watch?v=25VjadHR0zs)
 * [Android BLE](https://www.droidcon.com/2021/11/11/bluetooth-le-for-modern-android-development/) - 2021
+## Streams
+* [CodeWithTheItalians](https://www.twitch.tv/codewiththeitalians)
+* [intelligibabble](https://www.twitch.tv/intelligibabble)
 
-## People
+## Twitter
 ### Android
 * [Huyen Tue Dao](https://twitter.com/queencodemonkey)
 * [Divya Jain](https://twitter.com/divyajain2405)
 ### Tech
 * [Venkat Subramaniam](https://twitter.com/venkat_s) - Agile
+
+## GitHub
+* [skydoves](https://github.com/skydoves)
 
 ## Newsletters
 * [Android Weekly](https://androidweekly.net/)
@@ -23,6 +29,7 @@
 
 ## Events
 * [Droidcon](https://www.droidcon.com/)
+* [Android Makers](https://androidmakers.fr/)
 
 ## Articles
 [Android Vitals](https://developer.android.com/topic/performance/vitals)
@@ -44,6 +51,7 @@
 ## Books
 * [Domain Driven Design](https://www.kobo.com/us/en/ebook/domain-driven-design) - Eric Evans
 * [Domain Modeling Made Functional](https://www.kobo.com/us/en/ebook/domain-modeling-made-functional) - Scott Wlaschin
+* [Androids](https://www.amazon.com/Androids-Built-Android-Operating-System/dp/1737354810) - Chet Haase
 
 ## Tools
 * [Git Cola](https://git-cola.github.io/)
