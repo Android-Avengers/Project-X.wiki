@@ -6,18 +6,23 @@
 * [Clean Architecture w/Compose](https://www.youtube.com/watch?v=25VjadHR0zs)
 * [Android BLE](https://www.droidcon.com/2021/11/11/bluetooth-le-for-modern-android-development/) - 2021
 ## Streams
-* [CodeWithTheItalians](https://www.twitch.tv/codewiththeitalians)
-* [intelligibabble](https://www.twitch.tv/intelligibabble)
+* __[CodeWithTheItalians](https://www.twitch.tv/codewiththeitalians) - Android - Compose__
+* __[AdamMc331](https://www.twitch.tv/adammc331) - Android__
+* [intelligibabble](https://www.twitch.tv/intelligibabble) - Android - Compose
+* [VapeJuiceJordan](https://www.twitch.tv/vapejuicejordan) - Crypto
+* [mewtru](https://www.twitch.tv/mewtru) - Various
+* [Twitch SWE](https://www.twitch.tv/directory/game/Software%20and%20Game%20Development)
 
 ## Twitter
 ### Android
+* __[Romain Guy](https://twitter.com/romainguy) - Android Toolkit Eng Dir__
 * [Huyen Tue Dao](https://twitter.com/queencodemonkey)
 * [Divya Jain](https://twitter.com/divyajain2405)
 ### Tech
 * [Venkat Subramaniam](https://twitter.com/venkat_s) - Agile
 
 ## GitHub
-* [skydoves](https://github.com/skydoves)
+* __[skydoves](https://github.com/skydoves) - Android GDE__
 
 ## Newsletters
 * [Android Weekly](https://androidweekly.net/)
@@ -44,6 +49,7 @@
 * [Swipe](https://github.com/saket/swipe)
 ### Articles
 * [Keyboard](https://dev.to/tkuenneth/keyboard-handling-in-jetpack-compose-2593)
+### Videos
 
 ## Chrome Extensions
 * [Octotree](https://chrome.google.com/webstore/detail/octotree-github-code-tree/bkhaagjahfmjljalopjnoealnfndnagc) GitHub code tree
