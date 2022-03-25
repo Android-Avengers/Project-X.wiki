@@ -29,3 +29,4 @@ Column/Row Scope
 LazyColumn & LazyRow = RecyclerView
 - Care importing `androidx.compose.foundation.lazy.items`
 
+### CompositionLocal
