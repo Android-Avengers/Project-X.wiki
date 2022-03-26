@@ -18,8 +18,10 @@
 * __[Romain Guy](https://twitter.com/romainguy) - Android Toolkit Eng Dir__
 * [Huyen Tue Dao](https://twitter.com/queencodemonkey)
 * [Divya Jain](https://twitter.com/divyajain2405)
+* [Danny Preussler](https://twitter.com/PreusslerBerlin) - Soundcloud
 ### Tech
 * [Venkat Subramaniam](https://twitter.com/venkat_s) - Agile
+* [ppy](https://www.twitch.tv/ppy) - Game
 
 ## GitHub
 * __[skydoves](https://github.com/skydoves) - Android GDE__
