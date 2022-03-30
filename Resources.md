@@ -29,6 +29,7 @@
 ## Newsletters
 * [Android Weekly](https://androidweekly.net/)
 * [Kotlin Weekly](http://www.kotlinweekly.net/)
+* [jetc - Compose](https://jetc.dev/)
 
 ## Blogs
 * [Ivan Morgillo](https://www.ivanmorgillo.com/)
@@ -39,11 +40,14 @@
 * [Android Makers](https://androidmakers.fr/)
 
 ## Articles
-[Android Vitals](https://developer.android.com/topic/performance/vitals)
-[Gradle plugin development for busy engineers](https://dev.to/autonomousapps/defensive-development-gradle-plugin-development-for-busy-engineers-486c)
+* [Android Vitals](https://developer.android.com/topic/performance/vitals)
+* [Gradle plugin development for busy engineers](https://dev.to/autonomousapps/defensive-development-gradle-plugin-development-for-busy-engineers-486c)
 
 ## Libs
 * [Arrow](https://github.com/arrow-kt/arrow) Typed Functional Programming in Kotlin
+
+## Websites
+* [r/androiddev](https://www.reddit.com/r/androiddev/)
 
 ## Compose
 ### Libs
