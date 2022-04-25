@@ -1,6 +1,7 @@
 # XCode
 ## Deletion
 - ctrl + a + ctrl + k + ctrl + k: delete current line
+- ctrl + k, ctrl + y: delete and paste from last ctrl + k --> cmd + x doesn't work :(
 
 # Android Studio
 ## Movement
