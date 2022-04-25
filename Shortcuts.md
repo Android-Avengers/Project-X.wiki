@@ -1,5 +1,10 @@
+# XCode
+## Deletion
+- ctrl + a + ctrl + k + ctrl + k: delete current line
+
 # Android Studio
 ## Movement
+- ctrl + k: delete line, but preserves spacing
 - ctrl + p: up 1 line
 - ctrl + n: down 1 line
 - ctrl + b: back 1 char
