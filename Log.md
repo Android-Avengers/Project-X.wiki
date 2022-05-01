@@ -1,6 +1,23 @@
-##
+## 220430
 1. Mobile System Design Interview
-2. Compose - Components - Nav
+2. Abstract class
+  - protected abstract functions
+3. Can't integrate SAML with mobile...
+4. Interview Tips
+  - 3 Overwritten functions on RV
+5. Composition over Inheritance
+6. Kotlin Tips & Tricks
+7. SOLID Principles
+8. 4 Pillars of OOP
+9. LC
+```
+// Need to know!
+Binary Search
+Merge Sort
+Quick Sort
+DFS
+BFS
+```
 
 ## 220424
 1. [recompose](https://github.com/pocmo/recompose) - convert xml to composables
